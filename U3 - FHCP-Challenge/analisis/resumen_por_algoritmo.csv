@@ -1,0 +1,7 @@
+algoritmo,corridas,exitos,tasa_exito_media_pct,diferencia_exito_vs_ga_pp,paradas_evaluaciones,paradas_tiempo,promedio_de_medianas_faltantes_pct
+GA,100,0,0.0,0.0,100,0,44.84033993641477
+SA,100,0,0.0,0.0,100,0,45.38416575883561
+ACO,100,0,0.0,0.0,40,60,6.510572711709909
+ABC,100,0,0.0,0.0,100,0,64.69915960781698
+DE,100,0,0.0,0.0,100,0,78.13502578981303
+PSO,100,0,0.0,0.0,100,0,73.73714770596649

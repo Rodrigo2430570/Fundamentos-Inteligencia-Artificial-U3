@@ -1,0 +1,13 @@
+{
+  "estado": "completado",
+  "fecha_utc": "2026-11-06T20:05:00.961520+00:00",
+  "objetivo": 500,
+  "registros": 500,
+  "objetivo_cumplido": true,
+  "paginas_visitadas": 580,
+  "omisiones": 41,
+  "peticiones_esta_ejecucion": 581,
+  "pendientes": 148,
+  "csv": "C:\\Users\\LENOVO\\Documents\\ChatGPT\\Fundamentos de IA\\recomendador anime\\data\\animes.csv",
+  "registros_normalizados_desde_html": 43
+}

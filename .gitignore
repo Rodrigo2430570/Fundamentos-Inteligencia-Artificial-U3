@@ -1,0 +1,25 @@
+# Entornos de Python, cachés y archivos locales
+.venv/
+venv/
+env/
+__pycache__/
+*.py[co]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+!.env.template
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Corridas nuevas y análisis regenerados del FHCP Challenge
+/U3 - FHCP Challenge/tmp/
+/U3 - FHCP Challenge/codigo/resultados_demo/
+/U3 - FHCP Challenge/codigo/resultados_piloto/
+/U3 - FHCP Challenge/codigo/resultados_principal/
+/U3 - FHCP Challenge/codigo/inventario_fhcp.json
+/U3 - FHCP Challenge/analisis_regenerado/
+/U3 - FHCP Challenge/comparacion_fhcp/

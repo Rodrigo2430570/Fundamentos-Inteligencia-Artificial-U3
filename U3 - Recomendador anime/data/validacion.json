@@ -1,0 +1,16 @@
+{
+  "valido": true,
+  "fecha_utc": "2026-11-06T20:06:06.413030+00:00",
+  "csv": "C:\\Users\\LENOVO\\Documents\\ChatGPT\\Fundamentos de IA\\recomendador anime\\data\\animes.csv",
+  "sha256_csv": "04e37b215d52fe939b9061a821b9c3da5ab5e558f2dfa978947b205578187643",
+  "registros": 500,
+  "titulos_unicos": 500,
+  "urls_unicas": 500,
+  "filas_contrastadas_con_html": 500,
+  "columnas": [
+    "titulo de la serie",
+    "reseña",
+    "generos"
+  ],
+  "errores": []
+}
